@@ -1,0 +1,15 @@
+RELIEF FUND AUDIT SUMMARY
+========================================
+Beneficiaries checked      : 50
+Matched automatically      : 40
+Needs officer review (AI)  : 0
+Approved by officer        : 1
+Rejected by officer        : 1
+Duplicate payments         : 2
+Amount mismatch            : 2
+No payment found           : 4
+
+AI calls made              : 0  (failures: 0)
+Estimated manual time      : ~300 min (ASSUMPTION: 6 min per record; measure your own before claiming)
+
+Nothing is paid automatically. Items needing review wait for an officer.
